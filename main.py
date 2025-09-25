@@ -23,4 +23,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-# python main.py --files students1.csv students2.csv --report average
